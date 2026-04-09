@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FasesLuna — Reportes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 FasesLuna — Reportes</h1>
+    <p class="subtitulo">Estadísticas de detección por fase lunar</p>
+
+    <div id="cargando" class="cargando">⏳ Cargando datos...</div>
+
+    <!-- Tarjetas estadísticas -->
+    <div class="cards-grid" id="cardsGrid"></div>
+
+    <!-- Tabla de detecciones -->
+    <div class="tabla-section" id="tablaSection" style="display:none">
+      <h2 id="tituloTabla">📋 Cargando detecciones...</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Imagen</th>
+            <th>Fase</th>
+            <th>Confianza %</th>
+            <th>Tiempo (ms)</th>
+            <th>Fecha</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody id="tablaBody"></tbody>
+      </table>
+    </div>
+
+    <a href="../app1-detector/index.html" class="btn-detector">
+      🌙 Ir al Detector
+    </a>
+  </div>
+
+  <script type="module" src="reportes.js"></script>
+</body>
+</html>

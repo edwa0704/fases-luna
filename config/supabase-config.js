@@ -1,0 +1,2 @@
+export const SUPABASE_URL = "https://bomzfwmqovaorohrjcli.supabase.co";
+export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJvbXpmd21xb3Zhb3JvaHJqY2xpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU3NTMwMDQsImV4cCI6MjA5MTMyOTAwNH0.ygxeaypPhGP9IR4WzY4eFQ1SWYQKBCIwUyrn-D3C6j4";

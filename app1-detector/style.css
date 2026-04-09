@@ -1,0 +1,135 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0a0a1a;
+  color: #e0e0ff;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 620px;
+  width: 100%;
+}
+
+h1 { font-size: 2rem; margin-bottom: 8px; color: #c8b8ff; }
+.subtitulo { color: #888; margin-bottom: 24px; }
+
+.camara-area {
+  margin: 0 auto 16px;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid #2a2a4a;
+  box-shadow: 0 0 30px #c8b8ff22;
+  background: #000;
+}
+
+#webcam {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+}
+
+.modelo-estado {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 14px;
+}
+.modelo-estado.listo { color: #4cff91; }
+
+.btn-detectar {
+  background: #6c3fff;
+  color: white;
+  border: none;
+  padding: 14px 44px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: background 0.3s;
+}
+.btn-detectar:hover:not(:disabled) { background: #5230cc; }
+.btn-detectar:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.preview-area {
+  margin: 16px auto;
+  max-width: 220px;
+}
+.preview-label {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+.preview-area img {
+  width: 100%;
+  border-radius: 50%;
+  border: 3px solid #c8b8ff;
+  box-shadow: 0 0 20px #c8b8ff44;
+}
+
+.resultado {
+  background: #111128;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px 0;
+  border: 1px solid #2a2a4a;
+}
+.resultado h2 { font-size: 1.8rem; color: #fff; margin-bottom: 8px; }
+.resultado p { color: #aaa; margin: 4px 0; font-size: 1rem; }
+
+.estado { margin-top: 12px; font-size: 0.9rem; }
+.estado.ok { color: #4cff91; }
+.estado.error { color: #ff4c4c; }
+.estado.warning { color: #ffcc00; }
+
+.btn-reportes {
+  display: inline-block;
+  margin-top: 20px;
+  background: #1a3a1a;
+  color: #4cff91;
+  border: 1px solid #4cff91;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+}
+.btn-reportes:hover { background: #2a5a2a; }
+/* 🔘 CONTENEDOR DE BOTONES */
+.botones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* 🔍 BOTÓN CONFIDENCIA (nuevo) */
+.btn-confidencia {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Hover igual estilo que reportes */
+.btn-confidencia:hover {
+  background: #0284c7;
+}

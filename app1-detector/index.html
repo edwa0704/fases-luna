@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FasesLuna — Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌙 FasesLuna — Detector</h1>
+    <p class="subtitulo">Apunta la cámara a la luna y detectamos su fase</p>
+
+    <!-- Cámara -->
+    <div class="camara-area">
+      <video id="webcam" autoplay playsinline></video>
+      <canvas id="canvas" style="display:none"></canvas>
+    </div>
+
+    <!-- Estado del modelo -->
+    <p id="modeloEstado" class="modelo-estado">⏳ Cargando modelo...</p>
+
+    <!-- Botón capturar -->
+    <button class="btn-detectar" id="btnDetectar" disabled onclick="capturarYDetectar()">
+      📸 Capturar y Detectar
+    </button>
+
+    <!-- Preview captura -->
+    <div class="preview-area" id="previewArea" style="display:none">
+      <p class="preview-label">Imagen capturada:</p>
+      <img id="previewImg" src="" alt="Captura luna">
+    </div>
+
+    <!-- Resultado -->
+    <div class="resultado" id="resultado" style="display:none">
+      <h2 id="faseTexto"></h2>
+      <p id="confianzaTexto"></p>
+      <p id="tiempoTexto"></p>
+      <div class="estado" id="estadoGuardado"></div>
+    </div>
+
+    <!-- 🔥 CONTENEDOR DE BOTONES -->
+   <div class="botones">
+
+  <a href="../app2-reportes/index.html" class="btn-reportes">
+    📊 Ver Reportes
+  </a>
+
+  <a href="../app3-confidencia/index.html" class="btn-reportes btn-confidencia">
+    🔍 Confidencia
+  </a>
+
+</div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script type="module" src="detector.js"></script>
+</body>
+</html>
